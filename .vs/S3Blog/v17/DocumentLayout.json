@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "D:\\projects\\APIs\\S3\\S3Blog\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2751BE3F-5731-4A55-8DBB-7B64FFC1337B}|Blog.Infrastructure\\Blog.Infrastructure.csproj|d:\\projects\\apis\\s3\\s3blog\\blog.infrastructure\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2751BE3F-5731-4A55-8DBB-7B64FFC1337B}|Blog.Infrastructure\\Blog.Infrastructure.csproj|solutionrelative:blog.infrastructure\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2751BE3F-5731-4A55-8DBB-7B64FFC1337B}|Blog.Infrastructure\\Blog.Infrastructure.csproj|d:\\projects\\apis\\s3\\s3blog\\blog.infrastructure\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2751BE3F-5731-4A55-8DBB-7B64FFC1337B}|Blog.Infrastructure\\Blog.Infrastructure.csproj|solutionrelative:blog.infrastructure\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{96FC3E92-3DEE-4CFF-9148-D92472CB2D01}|Blog.APIs\\Blog.APIs.csproj|d:\\projects\\apis\\s3\\s3blog\\blog.apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96FC3E92-3DEE-4CFF-9148-D92472CB2D01}|Blog.APIs\\Blog.APIs.csproj|solutionrelative:blog.apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{36D8F6EB-F2BB-4754-A263-061BE79FB2BA}|Blog.Core\\Blog.Core.csproj|d:\\projects\\apis\\s3\\s3blog\\blog.core\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D8F6EB-F2BB-4754-A263-061BE79FB2BA}|Blog.Core\\Blog.Core.csproj|solutionrelative:blog.core\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D8F6EB-F2BB-4754-A263-061BE79FB2BA}|Blog.Core\\Blog.Core.csproj|d:\\projects\\apis\\s3\\s3blog\\blog.core\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D8F6EB-F2BB-4754-A263-061BE79FB2BA}|Blog.Core\\Blog.Core.csproj|solutionrelative:blog.core\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D8F6EB-F2BB-4754-A263-061BE79FB2BA}|Blog.Core\\Blog.Core.csproj|d:\\projects\\apis\\s3\\s3blog\\blog.core\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D8F6EB-F2BB-4754-A263-061BE79FB2BA}|Blog.Core\\Blog.Core.csproj|solutionrelative:blog.core\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D8F6EB-F2BB-4754-A263-061BE79FB2BA}|Blog.Core\\Blog.Core.csproj|d:\\projects\\apis\\s3\\s3blog\\blog.core\\blog.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{36D8F6EB-F2BB-4754-A263-061BE79FB2BA}|Blog.Core\\Blog.Core.csproj|solutionrelative:blog.core\\blog.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,27 +35,66 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AppDbContextModelSnapshot.cs",
-              "DocumentMoniker": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
-              "RelativeDocumentMoniker": "Blog.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
-              "ToolTip": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
-              "RelativeToolTip": "Blog.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Infrastructure\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Blog.Infrastructure\\Services\\CategoryService.cs",
+              "ToolTip": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Infrastructure\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Blog.Infrastructure\\Services\\CategoryService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T18:58:09.157Z",
+              "WhenOpened": "2025-09-05T13:18:58.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryDTo.cs",
+              "DocumentMoniker": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Core\\DTos\\CategoryDTo.cs",
+              "RelativeDocumentMoniker": "Blog.Core\\DTos\\CategoryDTo.cs",
+              "ToolTip": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Core\\DTos\\CategoryDTo.cs",
+              "RelativeToolTip": "Blog.Core\\DTos\\CategoryDTo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T13:14:22.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Core\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Blog.Core\\Models\\Category.cs",
+              "ToolTip": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Core\\Models\\Category.cs",
+              "RelativeToolTip": "Blog.Core\\Models\\Category.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T13:10:27.811Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.APIs\\Program.cs",
-              "RelativeDocumentMoniker": "Blog.APIs\\Program.cs",
-              "ToolTip": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.APIs\\Program.cs",
-              "RelativeToolTip": "Blog.APIs\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Core\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Blog.Core\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Core\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "Blog.Core\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwAoAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T18:50:05.17Z",
+              "WhenOpened": "2025-09-05T13:03:02.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Blog.Core",
+              "DocumentMoniker": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Core\\Blog.Core.csproj",
+              "RelativeDocumentMoniker": "Blog.Core\\Blog.Core.csproj",
+              "ToolTip": "D:\\projects\\APIs\\S3\\S3Blog\\Blog.Core\\Blog.Core.csproj",
+              "RelativeToolTip": "Blog.Core\\Blog.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T13:01:26.426Z",
               "EditorCaption": ""
             }
           ]
