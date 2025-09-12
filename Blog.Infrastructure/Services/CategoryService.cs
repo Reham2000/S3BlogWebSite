@@ -13,7 +13,7 @@ namespace Blog.Infrastructure.Services
 {
     public class CategoryService : ICategoryService
     {
-        // connect to database  DI
+        // DI
         private readonly AppDbContext _context;
         public CategoryService (AppDbContext context)
         {
@@ -21,75 +21,63 @@ namespace Blog.Infrastructure.Services
         }
         public async Task<IEnumerable<Category>> GetAllAsync()
         {
-            var Categories = await _context.Categories.ToListAsync();
-            //var Categories = _context.Categories.Select(cat => new Category
-            //{
-            //    Name = cat.Name,
-            //    Id = cat.Id,
-            //    Posts = cat.Posts
-
-            //});
-            return Categories;
+            // get all from Categories Table
+            return await _context.Categories.ToListAsync();
         }
 
         public async Task<Category> GetByIdAsync(int id)
         {
-            // return single element  one row
-            //var Category = await _context.Categories.SingleOrDefaultAsync();
-            // get first result  if null return null
-            //var Category = await _context.Categories.FirstOrDefaultAsync();
-            // get last result  if null return null
-            //var Category = await _context.Categories.LastOrDefaultAsync();
-            var Category = await _context.Categories.FindAsync(id);
-            return Category;
+            return await _context.Categories.FindAsync(id); // PK
+            //return await _context.Categories.FirstAsync(c => c.Id == id); 
+            //return await _context.Categories.LastAsync(c => c.Id == id); 
+            //return await _context.Categories.SingleAsync(c => c.Id == id);
+            //return await _context.Categories.FirstOrDefaultAsync(c => c.Id == id);
+            //return await _context.Categories.LastOrDefaultAsync(c => c.Id == id);
+            //return await _context.Categories.SingleOrDefaultAsync(c => c.Id == id);
         }
         public async Task<Category> CreateAsync(CategoryDTo category)
         {
-            // convert DTo To Database Model
-            var NewCategory = new Category
+            // Convert CategoryDTo To Category
+            var Category = new Category
             {
-                Name = category.Name
+                Name = category.Name,
             };
-            // add data to database  [add in background]
-            await _context.Categories.AddAsync(NewCategory);
-            // save in database
+            // Add To DB
+            await _context.Categories.AddAsync(Category);
+            // save
             await _context.SaveChangesAsync();
-            return NewCategory;
+            // Return
+            return Category;
         }
         public async Task<bool> UpdateAsync(int id, CategoryDTo category)
         {
-            // get item to update
+            // get old data from DB
             var Category = await GetByIdAsync(id);
             if(Category is null)
                 return false;
-            // set new values
+            // set new Data
             Category.Name = category.Name;
-
-            // save in database
+            _context.Categories.Update(Category);
             await _context.SaveChangesAsync();
             return true;
         }
+
         public async Task<bool> UpdateAsync(CategoryDTo category)
         {
-            // get item
             var Category = await GetByIdAsync(category.Id);
-            // validate if null not updated
-            if(Category is null) return false;
-            // set new values
+            if (Category is null)
+                return false;
             Category.Name = category.Name;
-            // save 
+            _context.Categories.Update(Category);
             await _context.SaveChangesAsync();
             return true;
         }
         public async Task<bool> DeleteAsync(int id)
         {
-            // get item
             var Category = await GetByIdAsync(id);
-            // validate if null not deleted
-            if(Category is null) return false;
-            // delete item
+            if(Category is null)
+                return false;
             _context.Categories.Remove(Category);
-            // Save in database
             await _context.SaveChangesAsync();
             return true;
         }
